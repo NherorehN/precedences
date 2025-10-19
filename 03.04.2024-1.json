@@ -1,0 +1,25 @@
+{
+    "name": "Zachary Alvarez",
+    "age": 36,
+    "address": {
+        "street": "Hall Trafficway",
+        "city": "North Denise",
+        "state": "Idaho",
+        "zip": "83083"
+    },
+    "contact": {
+        "phone": "(825)422-9170x7862",
+        "servicePhone": "800890850"
+    },
+    "birthday": "1989-05-07",
+    "ip": "178.82.236.138",
+    "foo": "bar",
+    "profile": {
+        "about": "Trouble artist I affect base affect medical PM. Woman should term by. Night mission reveal.\nSix though power parent sure human. Company shoulder goal game.",
+        "bio": "We authority four list important instead. Value her Democrat present sometimes who get. House capital subject anything offer seat."
+    },
+    "currency": [
+        "LYD",
+        "Libyan dinar"
+    ]
+}
