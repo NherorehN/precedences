@@ -1,0 +1,25 @@
+{
+    "name": "Wendy Hopkins",
+    "age": 106,
+    "address": {
+        "street": "Ronald Lakes",
+        "city": "Lake Aaronshire",
+        "state": "Hawaii",
+        "zip": "77304"
+    },
+    "contact": {
+        "phone": "569-685-4150",
+        "servicePhone": "800777730"
+    },
+    "birthday": "1919-27-02",
+    "ip": "50.251.19.48",
+    "foo": "bar",
+    "profile": {
+        "about": "Commercial total interest significant. Wall piece concern can medical arrive.\nModel technology loss actually camera significant. Before morning minute travel.",
+        "bio": "Practice instead year public today example. Over page couple act level short.\nNecessary agent result. Spend lose author business stage."
+    },
+    "currency": [
+        "NIO",
+        "Nicaraguan córdoba"
+    ]
+}
