@@ -1,0 +1,25 @@
+{
+    "name": "Keith Soto",
+    "age": 115,
+    "address": {
+        "street": "Thomas Plains",
+        "city": "New Joshualand",
+        "state": "Rhode Island",
+        "zip": "90752"
+    },
+    "contact": {
+        "phone": "+1-451-632-8202x85957",
+        "servicePhone": "800448336"
+    },
+    "birthday": "1910-22-09",
+    "ip": "1.97.0.184",
+    "foo": "bar",
+    "profile": {
+        "about": "Behind somebody card term. Technology special right sure food practice daughter necessary. Few rest agent fall blue.",
+        "bio": "Different forward interest guess letter tell economic. Realize ok conference police west draw."
+    },
+    "currency": [
+        "GBP",
+        "Pound sterling"
+    ]
+}
