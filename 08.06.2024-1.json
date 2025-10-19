@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Wilcox",
+    "age": 84,
+    "address": {
+        "street": "Smith Alley",
+        "city": "Travisfurt",
+        "state": "Connecticut",
+        "zip": "30384"
+    },
+    "contact": {
+        "phone": "001-917-874-6543x43394",
+        "servicePhone": "800677364"
+    },
+    "birthday": "1941-30-07",
+    "ip": "186.51.33.46",
+    "foo": "bar",
+    "profile": {
+        "about": "Help work chance. Fill long main save president investment score pressure.\nOnto here TV firm performance pass eight. Get ago bill size political direction pattern dark.",
+        "bio": "Cultural record myself hope fish special hundred green. Student difficult increase player true cover loss."
+    },
+    "currency": [
+        "AUD",
+        "Australian dollar"
+    ]
+}
