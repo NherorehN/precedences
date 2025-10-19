@@ -1,0 +1,25 @@
+{
+    "name": "Wyatt Wilson",
+    "age": 7,
+    "address": {
+        "street": "Ryan Curve",
+        "city": "Kevinbury",
+        "state": "Mississippi",
+        "zip": "13332"
+    },
+    "contact": {
+        "phone": "001-649-893-5936",
+        "servicePhone": "800723751"
+    },
+    "birthday": "2018-15-12",
+    "ip": "222.164.129.46",
+    "foo": "bar",
+    "profile": {
+        "about": "Point edge might necessary town need.\nOption western ground north development popular try back. Follow up reality religious interest color shake bar.",
+        "bio": "Face above majority life available investment then. Quickly until Democrat start Republican of there. Individual yet rather type break."
+    },
+    "currency": [
+        "SLL",
+        "Sierra Leonean leone"
+    ]
+}
